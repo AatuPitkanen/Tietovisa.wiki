@@ -15,9 +15,13 @@ Työnjako oli helppoa, koska tein tämän harjoitustyön yksin. Tietokannan teke
 * Kyselysivu 10h
 * documentointi 10h
 * kaaviot 10h
-
+### luokkakaavio
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/luokka.JPG)
+### tietokanta
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/ERR.JPG)
-![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/sequence.JPG)
-![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/usecases.JPG)
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/test.PNG)
+### sekvenssi kaavio
+![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/sequence.JPG)
+### usecases
+![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/usecases.JPG)
+
