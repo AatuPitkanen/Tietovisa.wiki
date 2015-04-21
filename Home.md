@@ -1,0 +1,19 @@
+Projektisuunnitelma
+Yleiskuvaus ongelmasta
+
+Miten voi tehdä dynaamisen ja täysin toimivan älypää tyyppisen ja palvelinpohjaisen tietokilpailun kyselyineen? Ohjelma on tietovisa, joka ottaa kaiken tarvittavan tiedon tietokannasta. Ohjelma on toteutettu harjoitustyönä kursseille IIM50300, IIZO3030 ja IIO11100 käyttäen php:tä ja mysql:ää.
+
+Tuntimäärät, työnjako ja vastuut
+
+Työnjako oli helppoa, koska tein tämän harjoitustyön yksin. Tietokannan tekemiseen ja suunnitteluun meni noin 5 tuntia. PHP osuuden suunnittelu ja ohjelman alkuun saaminen vei kohtalaisen paljon aikaa, koska en ole vastaavanlaista ohjelmaa ikinä tehnyt. Hitaan alun jälkeen pääsin hyvin vauhtiin. Alla parin tunnin tarkkuudella käytetty aika. 
+•	Tietokanta 5h
+•	Testidatan tekeminen 3h
+•	Sessioiden toimimaan saaminen 10h
+•	Lomakkeen tietojen postaaminen 5h
+•	Kysymysten/vastausten saaminen dynaamisesti peli ikkunaan 10h
+•	Pisteiden laskeminen 5h
+•	Kyselysivu 10h
+•	documentointi 10h
+•	kaaviot 10h
+
+
