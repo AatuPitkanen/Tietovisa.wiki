@@ -10,9 +10,9 @@ Työnjako oli helppoa, koska tein tämän harjoitustyön yksin. Tietokannan teke
 * Testidatan tekeminen 3h
 * Sessioiden toimimaan saaminen 10h
 * Lomakkeen tietojen postaaminen 5h
-* Kysymysten/vastausten saaminen dynaamisesti peli ikkunaan 10h
+* Kysymysten/vastausten saaminen dynaamisesti peli ikkunaan 8h
 * Pisteiden laskeminen 5h
-* Kyselysivu 10h
+* Kyselysivu 6h
 * documentointi 10h
 * kaaviot 10h
 
