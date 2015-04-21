@@ -19,3 +19,5 @@ Työnjako oli helppoa, koska tein tämän harjoitustyön yksin. Tietokannan teke
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/luokka.JPG)
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/ERR.JPG)
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/sequence.JPG)
+![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/usecases.JPG)
+![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/test.PNG)
