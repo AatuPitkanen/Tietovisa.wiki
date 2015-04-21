@@ -1,6 +1,6 @@
 # Projektin loppudocumentaatio
-_IIM50300 IIZO3030 IIO11100_
-_Aatu Pitkänen G3315 IIO12s2_
+**_IIM50300 IIZO3030 IIO11100_**
+**_Aatu Pitkänen G3315 IIO12s2_**
 ## Yleiskuvaus ongelmasta
 
 Miten voi tehdä dynaamisen ja täysin toimivan älypää tyyppisen ja palvelinpohjaisen tietokilpailun kyselyineen? Ohjelma on tietovisa, joka ottaa kaiken tarvittavan tiedon tietokannasta. Ohjelma on toteutettu harjoitustyönä kursseille IIM50300, IIZO3030 ja IIO11100 käyttäen php:tä ja mysql:ää.
