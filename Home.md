@@ -6,10 +6,10 @@ Miten voi tehdä dynaamisen ja täysin toimivan älypää tyyppisen ja palvelinp
 Tuntimäärät, työnjako ja vastuut
 
 Työnjako oli helppoa, koska tein tämän harjoitustyön yksin. Tietokannan tekemiseen ja suunnitteluun meni noin 5 tuntia. PHP osuuden suunnittelu ja ohjelman alkuun saaminen vei kohtalaisen paljon aikaa, koska en ole vastaavanlaista ohjelmaa ikinä tehnyt. Hitaan alun jälkeen pääsin hyvin vauhtiin. Alla parin tunnin tarkkuudella käytetty aika. 
-•	Tietokanta 5h
-•	Testidatan tekeminen 3h
-•	Sessioiden toimimaan saaminen 10h
-•	Lomakkeen tietojen postaaminen 5h
+*Tietokanta 5h
+*	Testidatan tekeminen 3h
+*	Sessioiden toimimaan saaminen 10h
+*	Lomakkeen tietojen postaaminen 5h
 •	Kysymysten/vastausten saaminen dynaamisesti peli ikkunaan 10h
 •	Pisteiden laskeminen 5h
 •	Kyselysivu 10h
