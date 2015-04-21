@@ -28,5 +28,5 @@ Työnjako oli helppoa, koska tein tämän harjoitustyön yksin. Tietokannan teke
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/sequence.JPG)
 
 ### usecases *
- 
+ **muuttunut esityksen jälkeen**
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/usecase.JPG)
