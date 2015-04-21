@@ -30,3 +30,12 @@ Työnjako oli helppoa, koska tein tämän harjoitustyön yksin. Tietokannan teke
 ### usecases *
  **muuttunut esityksen jälkeen**
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/usecase.JPG)
+
+## käyttöliittymä suunnitelma
+
+![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page1.JPG)
+![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page2.PNG)
+![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page3.JPG)
+![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page4.PNG)
+![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page5.JPG)
+![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page6.PNG)
