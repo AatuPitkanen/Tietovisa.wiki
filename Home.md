@@ -16,8 +16,8 @@ Työnjako oli helppoa, koska tein tämän harjoitustyön yksin. Tietokannan teke
 * documentointi 10h
 * kaaviot 10h
 
-###  luokkakaavio 
-**!!!!muuttunut esityksen jälkeen!!!!!**
+###  luokkakaavio (*)
+**muuttunut esityksen jälkeen**
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/luokka.JPG)
 
 ### tietokanta
