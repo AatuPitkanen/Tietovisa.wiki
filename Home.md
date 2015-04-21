@@ -31,7 +31,7 @@ Työnjako oli helppoa, koska tein tämän harjoitustyön yksin. Tietokannan teke
  **muuttunut esityksen jälkeen**
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/usecase.JPG)
 
-## käyttöliittymä suunnitelma
+## käyttöliittymä suunnitelma *
 
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page1.png)
 -----------------------------------------------
