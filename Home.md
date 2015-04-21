@@ -56,6 +56,6 @@ Jos nyt aloittaisin uudestaan tekemään tätä projektia lisäisin käyttäjien
 
 ## URL php filuihin *
 
-http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/TietoVisa/
+http://student.labranet.jamk.fi/~G3315/php/Tietovisa/TietoVisa/
 ## zip paketti '
 http://student.labranet.jamk.fi/~G3315/php/Tietovisa/TietoVisa/Tietovisa.zip
