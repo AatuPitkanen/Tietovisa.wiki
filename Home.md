@@ -19,7 +19,7 @@ Työnjako oli helppoa, koska tein tämän harjoitustyön yksin. Tietokannan teke
 * kaaviot 10h
 
 ###  luokkakaavio *
-**muuttunut esityksen jälkeen**
+**muuttunut esityksen jälkeen!**
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/luokka.JPG)
 
 ### tietokanta
@@ -30,7 +30,7 @@ Työnjako oli helppoa, koska tein tämän harjoitustyön yksin. Tietokannan teke
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/sequence.JPG)
 
 ### usecases *
- **muuttunut esityksen jälkeen**
+ **muuttunut esityksen jälkeen!**
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/usecase.JPG)
 
 ## käyttöliittymä suunnitelma *
