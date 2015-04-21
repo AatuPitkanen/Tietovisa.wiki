@@ -34,8 +34,11 @@ Työnjako oli helppoa, koska tein tämän harjoitustyön yksin. Tietokannan teke
 ## käyttöliittymä suunnitelma
 
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page1.png)
+-----------------------------------------------
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page2.png)
-![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page3.png)
+-----------------------------------------------
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page4.png)
+----------------------------------------------
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page5.png)
+----------------------------------------------
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page6.png)
