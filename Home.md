@@ -23,5 +23,5 @@ Työnjako oli helppoa, koska tein tämän harjoitustyön yksin. Tietokannan teke
 ### sekvenssi kaavio
 ![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/sequence.JPG)
 ### usecases
-![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/usecases.JPG)
+![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/usecase.JPG)
 
