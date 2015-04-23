@@ -20,30 +20,30 @@ Työnjako oli helppoa, koska tein tämän harjoitustyön yksin. Tietokannan teke
 
 ###  luokkakaavio *
 **muuttunut esityksen jälkeen!**
-![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/luokka.JPG)
+![](http://student.labranet.jamk.fi/~G3315/php/Tietovisa/luokka.JPG)
 
 ### tietokanta
 
-![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/ERR.JPG)
-![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/test.PNG)
+![](http://student.labranet.jamk.fi/~G3315/php/Tietovisa/ERR.JPG)
+![](http://student.labranet.jamk.fi/~G3315/php/Tietovisa/test.PNG)
 ### sekvenssi kaavio
-![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/sequence.JPG)
+![](http://student.labranet.jamk.fi/~G3315/php/Tietovisa/sequence.JPG)
 
 ### usecases *
  **muuttunut esityksen jälkeen!**
-![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/usecase.JPG)
+![](http://student.labranet.jamk.fi/~G3315/php/Tietovisa/usecase.JPG)
 
 ## käyttöliittymä suunnitelma *
 
-![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page1.png)
+![](http://student.labranet.jamk.fi/~G3315/php/Tietovisa/Page1.png)
 -----------------------------------------------
-![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page2.png)
+![](http://student.labranet.jamk.fi/~G3315/php/Tietovisa/Page2.png)
 -----------------------------------------------
-![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page4.png)
+![](http://student.labranet.jamk.fi/~G3315/php/Tietovisa/Page4.png)
 ----------------------------------------------
-![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page5.png)
+![](http://student.labranet.jamk.fi/~G3315/php/Tietovisa/Page5.png)
 ----------------------------------------------
-![](http://student.labranet.jamk.fi/~G3315/php/visa/Tietovisa/Page6.png)
+![](http://student.labranet.jamk.fi/~G3315/php/Tietovisa/Page6.png)
 
 ## Johtopäätökset ja itsearvio*
 
