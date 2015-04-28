@@ -53,10 +53,3 @@ Käyttäjien tila tallennetaan sessiohin ja datan lähetys toimii http POST meto
 
 Tarkoitus oli tehdä sisään kirjautuminen ja käyttäjä profiilit, mutta koska otin niin paljon kursseja tälle keväälle ei aika yksinkertaisesti riittänyt kaikkien ominaisuuksien toteuttamiseen.
 Jos nyt aloittaisin uudestaan tekemään tätä projektia lisäisin käyttäjien rekisteröinnin ja sisään kirjautumisen käyttäen todennäköisesti basic authia.  Lisäisin myös tietokantaan vielä muutaman sarakkeen (salasana, käyttäjäKategoria) sekä tekisin ohjelmasta aidosti oliopohjaisen. Olisin tyytyväinen jos saisin kaikista kolmesta kurssista arvosanaksi 3.
-
-## URL php filuihin
-http://student.labranet.jamk.fi/~G3315/php/Tietovisa/TietoVisa/
-## zip paketti
-http://student.labranet.jamk.fi/~G3315/php/Tietovisa/TietoVisa/Tietovisa.zip
-## loppuraportti word
-http://student.labranet.jamk.fi/~G3315/php/Tietovisa/TietoVisa/Loppuraportti-Aatu-Pitkanen.docx
